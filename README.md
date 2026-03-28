@@ -35,4 +35,7 @@ The dataset includes:
 ## Results
 The Random Forest model provided the best performance, achieving strong recall while maintaining acceptable precision.
 
-## Project Structure
+## 🎥 Video Presentation
+Watch the full presentation here:
+
+https://drive.google.com/file/d/1pM84QwE3J_VVNTIRNzmE41wMxsvAfIyx/view?usp=sharing
